@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4eee4">
+  <meta name="description" content="Pizza45 — піца, Chicago style та улюблені смаки. Обирай страви, збирай кошик і знаходь найближчу локацію у Києві.">
+  <title>Pizza45 — зустрічаємось на піці</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement-bar">
+    <span class="announcement-dot"></span>
+    <span>КИЇВ · 3 ЛОКАЦІЇ · ПРАЦЮЄМО ЩОДНЯ</span>
+    <a href="#locations">Знайти свою Pizza45 <span aria-hidden="true">↗</span></a>
+  </div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Pizza45 — на головну">
+      <span class="brand-word">pizza</span><span class="brand-number">45</span>
+      <span class="brand-note">PIZZA CLUB / KYIV</span>
+    </a>
+    <nav class="main-nav" aria-label="Головна навігація">
+      <a href="#menu">Меню</a>
+      <a href="#story">Наш підхід</a>
+      <a href="#locations">Локації</a>
+    </nav>
+    <div class="header-actions">
+      <a class="phone-link" href="tel:+380662962345"><span class="phone-icon">↗</span> 066 296 23 45</a>
+      <button class="cart-trigger" id="openCart" type="button" aria-label="Відкрити кошик">
+        <span class="cart-trigger-label">Кошик</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Відкрити меню" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-shell">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="eyebrow-line"></span> НЕ ПРОСТО ПІЦА. ТВОЯ PIZZA45.</div>
+        <h1>Зустрічаємось<br>на <em>піці.</em></h1>
+        <p class="hero-description">Класика, авторські поєднання та щедрий Chicago style. Обирай свій смак — а ми подбаємо про решту.</p>
+        <div class="hero-buttons">
+          <a class="button button-dark" href="#menu">Обрати піцу <span>↗</span></a>
+          <a class="text-link" href="#locations">Знайти найближчу локацію <span>→</span></a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-avatars" aria-hidden="true"><span>45</span><span>+</span><span>!</span></div>
+          <div><strong>Три точки у Києві</strong><small>Щоб улюблена піца була ближче</small></div>
+        </div>
+      </div>
+      <div class="hero-art reveal reveal-delay-1">
+        <div class="hero-image-halo"></div>
+        <div class="hero-photo-wrap">
+          <img class="hero-pizza" src="https://img.ps.me/11064/Products/4614495_1701270145.1921_original.jpeg" alt="Chicago style Seven Meat — фірмова велика піца Pizza45" fetchpriority="high" onerror="const parent=this.parentElement;this.remove();parent.classList.add('image-unavailable')">
+        </div>
+        <div class="hero-sticker"><span class="sticker-small">BIG MOOD</span><strong>CHICAGO<br>STYLE</strong><span class="sticker-arrow">↗</span></div>
+        <div class="hero-caption"><span class="caption-rule"></span><span>БІЛЬШЕ СИРУ.<br>БІЛЬШЕ ВРАЖЕНЬ.</span></div>
+        <div class="hero-index">01 <span>/</span> 03</div>
+      </div>
+      <div class="hero-side-note">ПІЦА, ЯКА ЗБИРАЄ ЛЮДЕЙ</div>
+    </section>
+
+    <div class="ticker" aria-label="Особливості Pizza45">
+      <div class="ticker-track">
+        <span>ПІЦА З ХАРАКТЕРОМ</span><i>✳</i><span>CHICAGO STYLE</span><i>✳</i><span>ТРИ ЛОКАЦІЇ У КИЄВІ</span><i>✳</i><span>ЗУСТРІЧАЄМОСЬ НА ПІЦІ</span><i>✳</i>
+        <span>ПІЦА З ХАРАКТЕРОМ</span><i>✳</i><span>CHICAGO STYLE</span><i>✳</i><span>ТРИ ЛОКАЦІЇ У КИЄВІ</span><i>✳</i><span>ЗУСТРІЧАЄМОСЬ НА ПІЦІ</span><i>✳</i>
+      </div>
+    </div>
+
+    <section class="intro-strip section-shell reveal">
+      <div class="intro-label">PIZZA45 / ПРО НАС</div>
+      <p>Піцерія для тих, хто любить <strong>смачно, щедро й без зайвого.</strong> Від знайомої класики до Chicago style, який точно не сплутаєш з іншим.</p>
+      <a href="#menu" class="round-link" aria-label="Перейти до меню">↓</a>
+    </section>
+
+    <section class="menu-section section-shell" id="menu">
+      <div class="section-heading reveal">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-line"></span> ЗНАЙДИ СВІЙ ШМАТОЧОК</div>
+          <h2>Меню<span class="heading-period">.</span></h2>
+        </div>
+        <div class="menu-heading-side"><span class="menu-count-label" id="menuCountLabel">40+ позицій</span><span>Улюблене — вже поруч</span></div>
+      </div>
+
+      <div class="menu-toolbar reveal">
+        <div class="category-tabs" id="categoryTabs" role="tablist" aria-label="Категорії меню">
+          <button class="category-tab is-active" data-category="all" role="tab" aria-selected="true">Усе меню</button>
+          <button class="category-tab" data-category="pizza" role="tab" aria-selected="false">Піца</button>
+          <button class="category-tab" data-category="chicago" role="tab" aria-selected="false">Chicago style</button>
+          <button class="category-tab" data-category="snacks" role="tab" aria-selected="false">Роли та кальцоне</button>
+          <button class="category-tab" data-category="extras" role="tab" aria-selected="false">Додатки</button>
+          <button class="category-tab" data-category="drinks" role="tab" aria-selected="false">Напої</button>
+        </div>
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+          <input id="menuSearch" type="search" placeholder="Знайти страву" autocomplete="off" aria-label="Пошук по меню">
+          <kbd>/</kbd>
+        </label>
+      </div>
+
+      <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+      <div class="no-results" id="noResults" hidden>
+        <span>¯\_(ツ)_/¯</span>
+        <strong>Нічого не знайшли</strong>
+        <p>Спробуй іншу назву або категорію.</p>
+        <button class="text-link" id="resetSearch" type="button">Скинути фільтри ↗</button>
+      </div>
+    </section>
+
+    <section class="chicago-feature section-shell reveal" id="chicago">
+      <div class="chicago-text">
+        <div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> НЕ СТРИМУЙ АПЕТИТ</div>
+        <h2>Маленькою<br>не буде.<br><em>Обіцяємо.</em></h2>
+        <p>Chicago style — це той самий момент, коли хочеться покликати всіх. Високі бортики, щедра начинка та вага, яку видно ще до першого шматочка.</p>
+        <a href="#menu" class="button button-light">Відкрити Chicago menu <span>↗</span></a>
+      </div>
+      <div class="chicago-art">
+        <div class="chicago-circle"></div>
+        <img src="https://img.ps.me/11064/6c350131-952a-45a7-9ec6-31801340c70f_image.jpeg" alt="Chicago style піца Жульєн" loading="lazy" onerror="const parent=this.parentElement;this.remove();parent.classList.add('is-image-missing')">
+        <div class="weight-stamp"><strong>1.8</strong><span>KG<br>OF JOY</span></div>
+        <span class="chicago-side-label">DEEP DISH / CHICAGO STYLE</span>
+      </div>
+      <span class="feature-corner">45°</span>
+    </section>
+
+    <section class="story-section section-shell" id="story">
+      <div class="story-top reveal">
+        <div class="eyebrow"><span class="eyebrow-line"></span> ТРОХИ ПРО НАС</div>
+        <h2>Не ускладнюємо.<br><em>Просто готуємо.</em></h2>
+      </div>
+      <div class="story-content">
+        <div class="story-photo reveal">
+          <img src="https://img.ps.me/11064/0d5e0824-62aa-4b01-9fcb-dd2c27f83b2f_image.jpeg" alt="Піца 4 М'яса від Pizza45" loading="lazy" onerror="const parent=this.parentElement;this.remove();parent.classList.add('is-image-missing')">
+          <span class="photo-index">P45 / EVERYDAY</span>
+          <span class="photo-spark">✳</span>
+        </div>
+        <div class="story-copy reveal reveal-delay-1">
+          <p class="story-lead">Хороша піца — це не привід чекати особливого дня. Це і є привід його зробити.</p>
+          <p>У меню Pizza45 є місце для перевіреної класики, сміливих смаків і великих Chicago-style піц. Обирай знайоме або пробуй щось нове — кожна зустріч починається з простого «беремо ще одну?».</p>
+          <div class="story-metrics">
+            <div><strong>03</strong><span>локації<br>у Києві</span></div>
+            <div><strong>45</strong><span>у назві.<br>у настрої.</span></div>
+            <div><strong>∞</strong><span>приводів<br>зустрітись</span></div>
+          </div>
+          <a class="text-link" href="#locations">Знайти Pizza45 поруч <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="locations-section" id="locations">
+      <div class="section-shell">
+        <div class="section-heading locations-heading reveal">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> ТЕПЕР ТИ ЗНАЄШ, КУДИ ЙТИ</div>
+            <h2>Ми поруч<span class="heading-period">.</span></h2>
+          </div>
+          <p>Обирай найближчу точку та телефонуй, щоб уточнити наявність і час приготування.</p>
+        </div>
+        <div class="locations-grid">
+          <article class="location-card reveal">
+            <div class="location-number">01 <span>KYIV / WEST</span></div>
+            <h3>Чорнобильська</h3>
+            <p>вул. Чорнобильська, 16</p>
+            <div class="location-bottom"><a href="https://www.google.com/maps/search/?api=1&query=вулиця+Чорнобильська+16+Київ" target="_blank" rel="noopener">Прокласти маршрут ↗</a><a href="tel:+380662962345" class="location-call">066 296 23 45</a></div>
+          </article>
+          <article class="location-card location-card-dark reveal reveal-delay-1">
+            <div class="location-number">02 <span>KYIV / BORSCHAHIVKA</span></div>
+            <h3>Зодчих</h3>
+            <p>вул. Зодчих, 50</p>
+            <div class="location-bottom"><a href="https://www.google.com/maps/search/?api=1&query=вулиця+Зодчих+50+Київ" target="_blank" rel="noopener">Прокласти маршрут ↗</a><a href="tel:+380662962345" class="location-call">066 296 23 45</a></div>
+          </article>
+          <article class="location-card reveal reveal-delay-2">
+            <div class="location-number">03 <span>KYIV / BEREZNYAKY</span></div>
+            <h3>Тичини</h3>
+            <p>просп. Павла Тичини, 26д</p>
+            <div class="location-bottom"><a href="https://www.google.com/maps/search/?api=1&query=проспект+Павла+Тичини+26д+Київ" target="_blank" rel="noopener">Прокласти маршрут ↗</a><a href="tel:+380662962345" class="location-call">066 296 23 45</a></div>
+          </article>
+        </div>
+        <div class="locations-meta reveal"><span>ГРАФІК РОБОТИ</span><strong>ЩОДНЯ · 10:00—22:00*</strong><small>*За інформацією сторінки контактів. Перед публікацією графік слід підтвердити.</small></div>
+      </div>
+    </section>
+
+    <section class="closing-cta section-shell reveal">
+      <div class="closing-mark">45</div>
+      <div class="closing-copy"><div class="eyebrow"><span class="eyebrow-line"></span> ПОЧНЕМО З ЧОГОСЬ СМАЧНОГО?</div><h2>Побачимось<br>на <em>піці.</em></h2></div>
+      <a href="#menu" class="button button-dark">Обрати улюблену <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-shell footer-main">
+      <a class="brand brand-footer" href="#top"><span class="brand-word">pizza</span><span class="brand-number">45</span><span class="brand-note">PIZZA CLUB / KYIV</span></a>
+      <div class="footer-tagline">Зустрічаємось<br>на піці<span>.</span></div>
+      <div class="footer-contact"><span>ЗАМОВЛЕННЯ / ДОВІДКА</span><a href="tel:+380662962345">+38 (066) 296-23-45</a><a href="tel:+380932962345">+38 (093) 296-23-45</a><a href="tel:+380962962345">+38 (096) 296-23-45</a></div>
+      <div class="footer-social"><span>МИ В СОЦМЕРЕЖАХ</span><a href="https://www.instagram.com/pizza45.ua/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://t.me/pizza45ua" target="_blank" rel="noopener">Telegram ↗</a><a href="https://www.tiktok.com/@pizza45.ua" target="_blank" rel="noopener">TikTok ↗</a></div>
+    </div>
+    <div class="section-shell footer-bottom"><span>© <span id="currentYear"></span> PIZZA45 · КОНЦЕПТ РЕДИЗАЙНУ</span><a href="#top">НА ПОЧАТОК ↑</a><span>MADE FOR GOOD TASTE</span></div>
+  </footer>
+
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Кошик" aria-hidden="true">
+    <div class="cart-header"><div><span class="cart-kicker">PIZZA45 / ORDER</span><h2>Твій кошик<span>.</span></h2></div><button class="close-cart" id="closeCart" type="button" aria-label="Закрити кошик">×</button></div>
+    <div class="cart-content" id="cartContent">
+      <div class="empty-cart"><div class="empty-cart-icon">45</div><strong>Тут поки порожньо</strong><p>Додай щось смачне з меню — і повернись сюди.</p><button class="button button-dark" id="browseMenu" type="button">До меню <span>↗</span></button></div>
+    </div>
+    <div class="cart-footer" id="cartFooter" hidden>
+      <div class="cart-total-row"><span>Разом</span><strong id="cartTotal">0 ₴</strong></div>
+      <button class="button button-dark checkout-button" id="goCheckout" type="button">Перейти до оформлення <span>↗</span></button>
+      <small>У демо-версії замовлення не передається до каси. Інтеграція з Poster підключається окремо.</small>
+    </div>
+  </aside>
+
+  <div class="checkout-modal" id="checkoutModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="checkout-backdrop" id="checkoutBackdrop"></div>
+    <div class="checkout-panel">
+      <button class="close-checkout" id="closeCheckout" type="button" aria-label="Закрити">×</button>
+      <div class="eyebrow"><span class="eyebrow-line"></span> ЩЕ КІЛЬКА ДЕТАЛЕЙ</div>
+      <h2 id="checkoutTitle">Оформлення<span>.</span></h2>
+      <form id="checkoutForm">
+        <label class="field-label">Як до тебе звертатись<input name="name" required placeholder="Твоє ім’я" maxlength="60"></label>
+        <label class="field-label">Номер телефону<input name="phone" required type="tel" inputmode="tel" placeholder="+38 0__ ___ __ __" maxlength="20"></label>
+        <div class="field-label">Як отримати замовлення?
+          <div class="order-types"><label><input type="radio" name="orderType" value="Самовивіз" checked><span>Самовивіз</span></label><label><input type="radio" name="orderType" value="Доставка"><span>Доставка</span></label></div>
+        </div>
+        <label class="field-label">Оберіть локацію<select name="branch"><option>Чорнобильська, 16</option><option>Зодчих, 50</option><option>просп. Павла Тичини, 26д</option></select></label>
+        <label class="field-label" id="addressField" hidden>Адреса доставки<input name="address" placeholder="Вулиця, будинок, квартира"></label>
+        <label class="field-label">Коментар до замовлення<textarea name="comment" rows="2" placeholder="Наприклад, не дзвонити у двері"></textarea></label>
+        <div class="checkout-disclaimer"><strong>Демо оформлення</strong><span>Ця форма не надсилає замовлення в ресторан. Після формування можна скопіювати заявку та зателефонувати менеджеру. Для робочого запуску потрібна інтеграція з Poster POS.</span></div>
+        <button class="button button-dark checkout-submit" type="submit">Сформувати замовлення <span>↗</span></button>
+      </form>
+      <div class="order-result" id="orderResult" hidden>
+        <div class="result-icon">✓</div><h3>Заявку сформовано!</h3><p>Це демонстраційний сценарій: замовлення ще не надіслано до Pizza45. Скопіюй текст або зателефонуй для підтвердження.</p>
+        <textarea id="orderSummary" readonly rows="8" aria-label="Текст замовлення"></textarea>
+        <button class="button button-dark checkout-submit" id="copyOrder" type="button">Скопіювати заявку <span>↗</span></button>
+        <a class="call-after-order" href="tel:+380662962345">Зателефонувати: 066 296 23 45</a>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="mobile-order-bar" id="mobileOrderBar" hidden aria-live="polite">
+    <div class="mobile-order-summary"><span id="mobileOrderQty">0 позицій</span><strong id="mobileOrderTotal">0 ₴</strong></div>
+    <button type="button" id="mobileOpenCart">Відкрити кошик <span aria-hidden="true">↗</span></button>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
